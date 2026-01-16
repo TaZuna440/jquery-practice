@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="jquery3.7.1.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="position: relative;">LINUS TORVALDS</h1>
+    <button id="hide">HIDE WINDOWS</button>
+    <button id="show">SHOW WINDOWS</button>
+    <button id="toggle">TOGGLE WINDOWS</button>
+    <button id="fadeIn">Fade In LINUS</button>
+    <button id="fadeOut">Fade Out LINUS</button>
+    <button id="fadeToggle">Fade Toggle Linus</button>
+    <button id="slideDown">Slide Down Linus</button>
+    <button id="slideUp">Slide Up Linus</button>
+    <button id="slideToggle">Slide Toggle Linus</button>
+    <button id="left">Left Windows</button>
+    <button id="right">Right Windows</button>
+    <button id="up">Up Windows</button>
+    <button id="down">Down Windows</button>
+    <button id="animate">Animate Windows</button>
+
+
+    <script>
+        $(document).ready(function(){
+            $("#hide").click(function(){
+                $("h1").hide(1000);
+            });
+            $("#show").click(function(){
+                $("h1").show(1000);
+            });
+            $("#toggle").click(function(){
+                $("h1").toggle(3000);
+            });
+            $("#fadeOut").click(function(){
+                $("h1").fadeOut(2500);
+            });
+            $("#fadeIn").click(function(){
+                $("h1").fadeIn(2500);
+            });
+            $("#fadeToggle").click(function(){
+                $("h1").fadeToggle(500);
+            });   
+            $("#slideDown").click(function(){
+                $("h1").slideDown(500);
+            });
+            $("#slideUp").click(function(){
+                $("h1").slideUp(500);
+            });  
+            $("#slideToggle").click(function(){
+                $("h1").slideToggle(500);
+            }); 
+
+            // MOVE BUTTONS
+            $("#left").click(function(){
+                $("h1").animate({
+                    left: '+=100px'
+                });
+            });
+            $("#right").click(function(){
+                $("h1").animate({
+                    left: '-=100px'
+                });
+            });   
+            $("#up").click(function(){
+                $("h1").animate({
+                    top: '-=100px'
+                });
+            });  
+            $("#down").click(function(){
+                $("h1").animate({
+                    top: '+=100px'
+                });
+            });  
+            $("#animate").click(function(){
+                $("h1").animate({
+                    left: '100px',
+                    top: '100px',
+                    fontSize : '300%',
+                    letterSpacing: '25px'
+                }, 2000);
+            });  
+        });
+    </script>
+</body>
+</html>
