@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="jquery3.7.1.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <!-- <p style="display: none;">HELLO LINUS TORVALDS</p> -->
+    ENTER A BASE : </label><input type="text" id="val1"><p style="display: inline;" id="tanong1"></p><br>
+    ENTER A HEIGHT : </label><input type="text" id="val2"><p style="display: inline;" id="tanong2"></p><br>
+    <button>GET TEXT</button>
+    <h1></h1>
+    <script>
+        $(document).ready(function(){
+            var val1,val2,sum;
+
+            $("#val1").on("input", function() {
+                if(isNaN($("#val1").val())) {
+                    $("#tanong1").text("Enter a number by charlie kirk")
+                    $("#tanong1").show();
+                }
+                else {
+                    $("#tanong1").hide();
+                }
+            });
+
+            $("#val2").on("input", function() {
+                if(isNaN($("#val2").val())) {
+                    $("#tanong2").text("Enter a number by charlie kirk")
+                    $("#tanong2").show();
+                }
+                else {
+                    $("#tanong2").hide();
+                }
+            });
+            
+           $("button").click(function() {
+                val1 = parseFloat($("#val1").val());
+                val2 = parseFloat($("#val2").val());
+                sum = (1/2) * val1 * val2;
+                $("h1").text("The area of triangle is " + sum + ". NIGGA!!!!");
+           })
+        });
+
+
+        // $(document).ready(function(){
+        //     $("input").on('input', function(){
+        //         if($("input").val().length > 0){
+        //             $("#bura").show();
+        //         } else {
+        //             $("#bura").hide();
+        //         }
+        //     });
+
+        //     $("#getval").click(function() {
+        //         $("h1").text($("input").val());
+        //     });
+
+        //     $("#bura").click(function() {
+        //         $("input").val("");
+        //         $("h1").text("");
+        //     });
+        // });
+
+        // $(document).ready(function(){
+        //     var val1,val2,sum;
+
+        //     $("#val1").on("input", function() {
+        //         if(isNaN($("#val1").val())) {
+        //             $("#tanong1").text("Enter a number by charlie kirk")
+        //             $("#tanong1").show();
+        //         }
+        //         else {
+        //             $("#tanong1").hide();
+        //         }
+        //     });
+
+        //     $("#val2").on("input", function() {
+        //         if(isNaN($("#val2").val())) {
+        //             $("#tanong2").text("Enter a number by charlie kirk")
+        //             $("#tanong2").show();
+        //         }
+        //         else {
+        //             $("#tanong2").hide();
+        //         }
+        //     });
+
+        //    $("button").click(function() {
+        //         val1 = parseFloat($("#val1").val());
+        //         val2 = parseFloat($("#val2").val());
+        //         sum = val1 + val2;
+        //         $("h1").text("The sum is " + sum + ". NIGGA!!!!");
+        //    })
+        // });
+    </script>
+</body>
+</html>
